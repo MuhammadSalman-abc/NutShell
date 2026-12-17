@@ -1,4 +1,4 @@
 export const application = Object.freeze({
-  name: "Workspace",
+  name: "Salman Portfolio",
   description: "Production-ready web and API foundation"
 });
